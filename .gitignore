@@ -1,0 +1,27 @@
+# ── DATA AND OUTPUTS ───────────────────────────────────────────────────────────
+data/
+output/
+
+# ── MODEL WEIGHTS (large files — download separately) ─────────────────────────
+models/*.pth
+models/best_model_*.joblib
+
+# ── PYTHON CACHE ───────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ── RESULTS AND LOGS ───────────────────────────────────────────────────────────
+*.xlsx
+runs/
+
+# ── OS FILES ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── EDITOR FILES ───────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp

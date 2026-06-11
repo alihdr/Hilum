@@ -1,0 +1,14 @@
+torch
+torchvision
+opencv-python
+Pillow
+numpy
+pandas
+openpyxl
+xlsxwriter
+scikit-learn
+pycocotools
+joblib
+seaborn
+scipy
+tqdm
